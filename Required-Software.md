@@ -1,7 +1,3 @@
-# List of software installed on Alienware Laptop
-
-## Essential software for running the SBN application
-
 ### [3D Slicer](https://download.slicer.org/)
 
 GPU Rendering is preferred in Slicer (CPU can be laggy). To enable for Alienware laptop:
