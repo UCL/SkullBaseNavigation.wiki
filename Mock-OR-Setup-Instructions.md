@@ -1,7 +1,7 @@
 # Mock OR Tracking Experiment Setup Instructions
 
 ## Software Requirements
-[See Here](list of installed software)
+[Required Software](https://github.com/UCL/SkullBaseNavigation/wiki/Required-Software)
 
 ## Hardware Requirements
 * **StealthStation**: Main station & trackers (reference, stylus and SureTrack2)
